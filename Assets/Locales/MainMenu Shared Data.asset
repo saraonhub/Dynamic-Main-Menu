@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: MainMenu Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: MainMenu
+  m_TableCollectionNameGuidString: 611257cb570e14da696509f3cf90e142
+  m_Entries:
+  - m_Id: 6474948608
+    m_Key: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70903652352
+    m_Key: "Settings\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 207612796928
+    m_Key: "Credits\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 284741853184
+    m_Key: Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352437919744
+    m_Key: MasterVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 513562107904
+    m_Key: MusicVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 648065048576
+    m_Key: SFXVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 791090814976
+    m_Key: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 890982359040
+    m_Key: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 973891166208
+    m_Key: Reset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16936355225600
+    m_Key: dev
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17129200934912
+    m_Key: RainEffect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17305995042816
+    m_Key: ButtonsSFX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17535943565312
+    m_Key: RainSFX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17775459295232
+    m_Key: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17888197992448
+    m_Key: Typography
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18035233513472
+    m_Key: Engine
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 7146529401481200041
+  references:
+    version: 2
+    RefIds:
+    - rid: 7146529401481200041
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1798642275465

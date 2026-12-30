@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MainMenu_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 611257cb570e14da696509f3cf90e142, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 6474948608
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70903652352
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 207612796928
+    m_Localized: Credits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 284741853184
+    m_Localized: Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352437919744
+    m_Localized: Master Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 513562107904
+    m_Localized: Music Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 648065048576
+    m_Localized: Sound Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 791090814976
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 890982359040
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 973891166208
+    m_Localized: Reset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16936355225600
+    m_Localized: 'Designed and Developed by:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17129200934912
+    m_Localized: 'Rain Effect: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17305995042816
+    m_Localized: 'SFX - Buttons:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17535943565312
+    m_Localized: 'SFX - Rain: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17775459295232
+    m_Localized: 'Music: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17888197992448
+    m_Localized: 'Typography:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18035233513472
+    m_Localized: 'Engine:'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
